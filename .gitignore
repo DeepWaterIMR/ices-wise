@@ -1,0 +1,14 @@
+# ices-wise holds instructions only. Never commit downloaded data.
+*.rds
+*.rda
+*.RData
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.zip
+*.parquet
+data/
+.DS_Store
+.Rhistory
+.Rproj.user/

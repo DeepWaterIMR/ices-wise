@@ -1,0 +1,5 @@
+# Downloaded ICES files should not be read wholesale into context.
+*.zip
+*.csv
+*.xlsx
+*.rds
