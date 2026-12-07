@@ -3,7 +3,7 @@
 # ices-wise — ICES stock data for AI coding agents
 
 <!-- version -->
-**Version 0.0.1** (2026-12-07)
+**Version 0.0.2** (2026-12-07)
 
 ices-wise is a knowledge pack that teaches a coding agent (Claude Code, Codex, Cursor, Gemini CLI, …) to fetch public ICES stock information from R with tidyverse code:
 

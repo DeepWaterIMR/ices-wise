@@ -1,6 +1,6 @@
 # SAG web services (icesSAG)
 
-Base URL `https://sag.ices.dk/SAG_API/api`; API documentation `https://sag.ices.dk/sag_api/docs/swagger/index.html`. All read services are public. Checked against icesSAG 1.6.6, December 2026. `icesSAG::sag_messages(TRUE)` prints every URL called.
+Base URL `https://sag.ices.dk/SAG_API/api`; API documentation `https://sag.ices.dk/sag_api/docs/swagger/index.html`. All read services are public. Checked in December 2026 against icesSAG 1.6.2 (the CRAN release) and the 1.6.6 source on GitHub and r-universe. `icesSAG::sag_messages(TRUE)` prints every URL called.
 
 | Function | Service | Returns (key columns) |
 |---|---|---|
